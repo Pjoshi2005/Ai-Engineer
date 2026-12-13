@@ -11,10 +11,16 @@ dependencies = [
     "google-genai>=2.31.0",
     "groq>=1.7.0",
     "ipykernel>=7.4.0",
+    "langsmith>=0.16.0",
     "matplotlib>=3.11.2",
     "openai>=3.31.0",
     "pandas>=3.1.0",
     "python-dotenv>=1.2.4",
     "qdrant-client>=1.20.0",
     "requests>=2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "langsmith>=0.16.0",
 ]
